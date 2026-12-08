@@ -1,3 +1,6 @@
+source 'https://github.com/flarelane/Specs.git'
+source 'https://cdn.cocoapods.org/'
+
 # Uncomment this line to define a global platform for your project
 platform :ios, '15.0'
 
@@ -35,7 +38,7 @@ end
 
 target 'FlareLaneNotificationServiceExtension' do
   use_frameworks!
-  pod 'FlareLane', '1.12.0'
+  pod 'FlareLane', '1.12.1'
 end
 
 post_install do |installer|

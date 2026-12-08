@@ -1,3 +1,9 @@
+## 1.12.1
+
+- Bump the native FlareLane iOS SDK to 1.12.1, which fixes bottom sheet in-app messages appearing shifted right and cut off on iOS 26.4+.
+- FlareLane iOS 1.12.1 is published to the FlareLane Specs repo instead of CocoaPods trunk. Add `source 'https://github.com/flarelane/Specs.git'` and `source 'https://cdn.cocoapods.org/'` at the top of `ios/Podfile`, and pin `FlareLane` 1.12.1 in the Notification Service Extension target.
+- Android is unchanged (native Android SDK 1.12.0).
+
 ## 1.12.0
 
 - Add an optional `region` parameter to `initialize` for projects created in the Seoul region: `FlareLane.shared.initialize(projectId, region: 'kr')`. Omitting it keeps the default `"us"` region.
